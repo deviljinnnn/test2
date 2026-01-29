@@ -1,0 +1,32 @@
+# Pentest Agent - Requirements
+# ================================
+
+# Core - Obligatoire
+httpx>=0.25.0          # Client HTTP pour Ollama
+
+# RAG - Phase 2 (optionnel mais recommandé)
+chromadb>=0.4.0        # Base vectorielle
+# Note: chromadb installe automatiquement les embeddings par défaut
+
+# Utilitaires
+python-dotenv>=1.0.0   # Variables d'environnement (optionnel)
+
+# Interface améliorée (optionnel)
+rich>=13.0.0           # Formatage console
+
+# Dev (optionnel)
+pytest>=7.0.0          # Tests
+black>=23.0.0          # Formatage code
+
+# ================================
+# Installation minimale:
+#   pip install httpx
+#
+# Installation complète avec RAG:
+#   pip install httpx chromadb
+#
+# Dans un venv:
+#   python -m venv venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+# ================================
